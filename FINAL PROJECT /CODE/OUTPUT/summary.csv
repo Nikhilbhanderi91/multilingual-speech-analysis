@@ -1,0 +1,2 @@
+input_file,duration_s,n_syllables,speech_time_s,total_pause_time_s,n_pauses,avg_pause_s,speech_rate_syll_per_s,articulation_rate_syll_per_s,mean_f0_hz,median_f0_hz,std_f0_hz,f0_range_hz,mean_intensity_db,std_intensity_db,pvi_raw,pause_ratio,speech_pause_ratio,snr_db_est
+input_audio.wav,22.045,87,19.36,2.685,3,0.28,3.9465,4.4938,211.59,192.77,87.82,417.53,-15.761,3.168,65.474,0.1218,7.2104,5.46
